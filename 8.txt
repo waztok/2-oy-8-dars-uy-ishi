@@ -1,0 +1,8 @@
+nom = input("nomi: ")
+ram = int(input("ram: "))
+ssd = int(input("ssd: "))
+ghz = float(input("chastota: "))
+print(nom, type(nom))
+print(ram, type(ram))
+print(ssd, type(ssd))
+print(ghz, type(ghz))

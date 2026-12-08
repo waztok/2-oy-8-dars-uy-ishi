@@ -1,0 +1,4 @@
+ism = input("ism: ")
+fam = input("familiya: ")
+yosh = int(input("yosh: "))
+print(ism, fam, yosh)

@@ -1,0 +1,5 @@
+marka = input("marka: ")
+model = input("model: ")
+yil = int(input("yil: "))
+narx = float(input("narx: "))
+print(f"{yil}-yilgi {marka} {model} narxi {narx}")

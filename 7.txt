@@ -1,0 +1,5 @@
+ism = input("ism: ")
+b1 = float(input("1-baho: "))
+b2 = float(input("2-baho: "))
+b3 = float(input("3-baho: "))
+print(ism, "ortacha:", (b1 + b2 + b3) / 3)

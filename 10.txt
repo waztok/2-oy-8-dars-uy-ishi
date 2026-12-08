@@ -1,0 +1,5 @@
+ism = input("ism: ")
+oylik = float(input("oylik: "))
+qoshimcha = float(input("qoshimcha: "))
+jami = oylik + qoshimcha
+print(f"{ism}ning oyligi {oylik}, qoshimcha {qoshimcha}, jami {jami}")

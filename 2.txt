@@ -1,0 +1,6 @@
+d_narx = float(input("daftar narxi: "))
+d_son = int(input("daftar soni: "))
+r_narx = float(input("ruchka narxi: "))
+r_son = int(input("ruchka soni: "))
+print("daftar jami:", d_narx * d_son)
+print("ruchka jami:", r_narx * r_son)

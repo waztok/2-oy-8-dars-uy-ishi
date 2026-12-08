@@ -1,0 +1,4 @@
+yol = float(input("yol: "))
+mehmonxona = float(input("mehmonxona: "))
+ovqat = float(input("ovqat: "))
+print("jami:", yol + mehmonxona + ovqat)

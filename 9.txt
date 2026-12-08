@@ -1,0 +1,13 @@
+taom = input("taom: ")
+t_narx = int(input("taom narxi: "))
+ichimlik = input("ichimlik: ")
+i_narx = int(input("ichimlik narxi: "))
+jami = t_narx + i_narx
+
+print("========== BUYURTMA ==========")
+print("Taom:", taom)
+print("Narxi:", t_narx, "so'm\n")
+print("Ichimlik:", ichimlik)
+print("Narxi:", i_narx, "so'm\n")
+print("Jami:", jami, "so'm")
+print("==============================")

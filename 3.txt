@@ -1,0 +1,8 @@
+ism = input("ism: ")
+yosh = int(input("yosh: "))
+boy = float(input("boy: "))
+vazn = float(input("vazn: "))
+print("Futbolchi:", ism)
+print("Yoshi:", yosh)
+print("Bo'yi:", boy, "metr")
+print("Vazni:", vazn, "kg")

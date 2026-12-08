@@ -1,0 +1,4 @@
+nom = input("telefon nomi: ")
+narx = float(input("narxi: "))
+son = int(input("soni: "))
+print(nom, "jami:", narx * son)
